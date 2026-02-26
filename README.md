@@ -104,7 +104,7 @@ GET /analyze/technology
 ⚙️ Installation & Setup
 1️⃣ Clone the repository
 
-git clone https://github.com/your-username/market-intelligence-api.git
+git clone https://github.com/bhavyasribondili/market-intelligence-api.git
 cd market-intelligence-api
 
 2️⃣ Create virtual environment
